@@ -24,7 +24,8 @@ Sys.setenv(FREESURFER_HOME = "/Applications/freesurfer/7.4.1")
 atlases <- create_wholebrain_from_volume(
   context_opts = list(silhouette = "aseg"),
   input_volume = here::here(
-    "data-raw", "source",
+    "data-raw",
+    "source",
     "Hammers_mith_atlas_n30r83_SPM5.nii.gz"
   ),
   input_lut = here::here("data-raw", "source", "Hammersmith_LUT.txt"),
@@ -66,6 +67,9 @@ atlases <- create_wholebrain_from_volume(
   atlas_view_keep(c("axial_2", "coronal_2", "sagittal_left"))
 
 usethis::use_data(
-  .hammersmith_cortical, .hammersmith_subcortical,
-  overwrite = TRUE, compress = "xz", internal = TRUE
+  .hammersmith_cortical,
+  .hammersmith_subcortical,
+  overwrite = TRUE,
+  compress = "xz",
+  internal = TRUE
 )
