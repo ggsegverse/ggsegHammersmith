@@ -55,32 +55,14 @@ pak::pak("ggsegverse/ggsegHammersmith")
 #| label: cortical
 library(ggseg)
 library(ggsegHammersmith)
-library(ggplot2)
-
-ggplot() +
-  geom_brain(
-    atlas = hammersmith_cortical(),
-    mapping = aes(fill = label),
-    position = position_brain(hemi ~ view),
-    show.legend = FALSE
-  ) +
-  scale_fill_manual(values = ggseg.formats::atlas_palette(hammersmith_cortical()), na.value = "grey") +
-  theme_void()
+plot(hammersmith_cortical())
 ```
 
 ## Subcortical atlas
 
 ```{r}
 #| label: subcortical
-ggplot() +
-  geom_brain(
-    atlas = hammersmith_subcortical(),
-    mapping = aes(fill = label),
-    position = position_brain(. ~ view),
-    show.legend = FALSE
-  ) +
-  scale_fill_manual(values = ggseg.formats::atlas_palette(hammersmith_subcortical()), na.value = "grey") +
-  theme_void()
+plot(hammersmith_subcortical())
 ```
 
 ## Data source
