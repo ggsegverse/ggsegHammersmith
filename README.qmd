@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegHammersmith)](https://ggseg.r-universe.dev/ggsegHammersmith)
 <!-- badges: end -->
 
-Hammersmith Brain Atlas for the ggseg ecosystem.
+Hammersmith Brain Atlas for the ggsegverse.
 
 ## Installation
 

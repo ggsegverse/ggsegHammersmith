@@ -10,7 +10,7 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegHammersmith.png)](https://ggseg.r-universe.dev/ggsegHammersmith)
 <!-- badges: end -->
 
-Hammersmith Brain Atlas for the ggseg ecosystem.
+Hammersmith Brain Atlas for the ggsegverse.
 
 ## Installation
 
