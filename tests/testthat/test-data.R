@@ -41,12 +41,12 @@ describe("hammersmith atlas coverage", {
       setdiff(cortical, "unknown"),
       ggseg.formats::atlas_labels(hammersmith_subcortical())
     )
-    expect_equal(length(labels), 83)
+    expect_length(labels, 83L)
   })
 
   it("has a mesh per subcortical structure", {
     meshes <- ggseg.formats::atlas_meshes(hammersmith_subcortical())
-    expect_equal(
+    expect_identical(
       nrow(meshes),
       length(ggseg.formats::atlas_labels(hammersmith_subcortical()))
     )

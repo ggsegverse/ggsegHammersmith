@@ -22,8 +22,8 @@ atlas of the human brain. \emph{NeuroImage}, 19(4):1301-1315.
 \doi{10.1016/S1053-8119(03)00165-7}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{hammersmith_cortical}()}
+Other ggseg_atlases:
+\code{\link[=hammersmith_cortical]{hammersmith_cortical()}}
 }
 \concept{ggseg_atlases}
 \concept{subcortical_atlases}

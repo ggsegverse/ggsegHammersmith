@@ -10,7 +10,6 @@
 #'   atlas of the human brain. *NeuroImage*, 19(4):1301-1315.
 #'   \doi{10.1016/S1053-8119(03)00165-7}
 #' @return A [ggseg.formats::ggseg_atlas] object (cortical).
-#' @import ggseg.formats
 #' @export
 #' @examples
 #' hammersmith_cortical()
