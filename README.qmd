@@ -54,6 +54,7 @@ pak::pak("ggsegverse/ggsegHammersmith")
 ```{r}
 #| label: cortical
 library(ggseg)
+library(ggseg.formats)
 library(ggsegHammersmith)
 plot(hammersmith_cortical())
 ```
