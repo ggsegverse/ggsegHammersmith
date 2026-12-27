@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegHammersmith/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegHammersmith/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegHammersmith.png)](https://ggseg.r-universe.dev/ggsegHammersmith)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegHammersmith.png)](https://ggsegverse.r-universe.dev/ggsegHammersmith)
 <!-- badges: end -->
 
 Hammersmith Brain Atlas for the ggsegverse.
@@ -15,11 +15,11 @@ Hammersmith Brain Atlas for the ggsegverse.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
