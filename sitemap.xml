@@ -1,11 +1,11 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>/404.html</loc></url>
-<url><loc>/authors.html</loc></url>
-<url><loc>/index.html</loc></url>
-<url><loc>/news/index.html</loc></url>
-<url><loc>/reference/ggsegHammersmith-package.html</loc></url>
-<url><loc>/reference/hammersmith_cortical.html</loc></url>
-<url><loc>/reference/hammersmith_subcortical.html</loc></url>
-<url><loc>/reference/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/404.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/authors.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/news/index.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/reference/ggsegHammersmith-package.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/reference/hammersmith_cortical.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/reference/hammersmith_subcortical.html</loc></url>
+<url><loc>https://ggsegverse.github.io/ggsegHammersmith/reference/index.html</loc></url>
 </urlset>
 

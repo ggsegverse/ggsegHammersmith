@@ -2,4 +2,7 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles: {}
-last_built: 2026-12-27T10:15Z
+last_built: 2026-12-27T17:26Z
+urls:
+  reference: https://ggsegverse.github.io/ggsegHammersmith/reference
+  article: https://ggsegverse.github.io/ggsegHammersmith/articles
