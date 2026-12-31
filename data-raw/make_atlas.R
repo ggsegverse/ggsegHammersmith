@@ -63,7 +63,7 @@ atlases <- create_wholebrain_from_volume(
 .hammersmith_subcortical <- atlases$subcortical |>
   atlas_simplify(keep = 0.5, exclude = context()) |>
   atlas_smooth(smoothness = 0.4, method = "chaikin", exclude = context()) |>
-  atlas_simplify(keep = 0.9, labels = context()) |>
+  atlas_simplify(keep = 0.9, pattern = context()) |>
   atlas_view_keep(c("axial_2", "coronal_2", "sagittal_left"))
 
 usethis::use_data(
